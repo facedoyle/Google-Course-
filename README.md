@@ -9,3 +9,5 @@ This repo is an index of my course projects from the Google Cybersecurity Profes
 - [Professional Statement](https://github.com/facedoyle/Professional_Statement.md.git)
 - [Incident Report Analysis – DDoS Case Study](https://github.com/facedoyle/NIST-CSF)
 - [Linux-Introduction](https://github.com/facedoyle/Linux-Introduction)
+- [SQL- Filters](https://github.com/facedoyle/SQL-Filters)
+- 
